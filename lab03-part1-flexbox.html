@@ -57,7 +57,7 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        background: linear-gradient(135deg, #667eea 0%, #ffffff 100%);
+        background: linear-gradient(135deg, #3a5eff 0%, hwb(0 13% 0%) 100%);
         color: white;
         padding: 4rem 2rem;
         text-align: center;
@@ -188,6 +188,46 @@
       }
       .read-more:hover {
         color: #2980b9;
+      }
+
+      /* Footer - Flexbox */
+      footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: flex-start;
+        background: linear-gradient(135deg, #3a5eff 0%, hwb(0 0% 0%) 100%);
+        color: rgb(255, 255, 255);
+        padding: 2rem;
+        margin-top: 3rem;
+        gap: 2rem;
+      }
+      .footer-section {
+        flex: 1;
+        min-width: 200px;
+      }
+      .footer-section h4 {
+        margin-bottom: 1rem;
+        color: #ffffff;
+      }
+      .footer-section ul {
+        list-style: 0;
+      }
+      .footer-section a {
+        color: #bdc3c7;
+        text-decoration: none;
+        display: block;
+        margin-bottom: 0.5rem;
+      }
+      .footer-section a:hover {
+        color: #3498db;
+      }
+      .footer-bottom {
+        flex: 1 1 100%;
+        text-align: center;
+        padding-top: 1rem;
+        border-top: 1px solid #34495e;
+        color: #95a5a6;
       }
     </style>
   </head>
